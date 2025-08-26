@@ -1,0 +1,25 @@
+.heading{
+    text-align: center;
+}
+
+.content{
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.main{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.main-button{
+    padding: 15px;
+    width: 6%;
+    background-color: red;
+}
+
+.main-button:hover{
+    background-color: yellow;
+}
